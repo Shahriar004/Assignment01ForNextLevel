@@ -1,0 +1,2 @@
+ Generics:
+Generics are mainly type variables.That allows us to create fuctions, classes or interfaces. Instead of locking a specific data type like number, string when writing code, we can use a placeholder that gets filled with a real type only when the code is actually used.j
